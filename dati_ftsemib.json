@@ -1,9 +1,9 @@
 {
-    "ultimo_aggiornamento": "2026-12-29 21:57:22",
+    "ultimo_aggiornamento": "2026-12-30 23:33:50",
     "dati": [
         {
             "ticker": "AMP.MI",
-            "nome": "AMP.MI",
+            "nome": "Amplifon S.p.A.",
             "prezzo": 13.43,
             "sma_20": 12.65,
             "sma_50": 12.26,
@@ -45,7 +45,7 @@
         },
         {
             "ticker": "TEN.MI",
-            "nome": "TEN.MI",
+            "nome": "Tenaris S.A.",
             "prezzo": 29.45,
             "sma_20": 27.39,
             "sma_50": 26.4,
@@ -87,7 +87,7 @@
         },
         {
             "ticker": "IGD.MI",
-            "nome": "IGD.MI",
+            "nome": "Immobiliare Grande Distribuzione SIIQ S.p.A.",
             "prezzo": 5.23,
             "sma_20": 4.98,
             "sma_50": 4.44,
@@ -129,7 +129,7 @@
         },
         {
             "ticker": "ERG.MI",
-            "nome": "ERG.MI",
+            "nome": "ERG S.p.A.",
             "prezzo": 24.4,
             "sma_20": 23.65,
             "sma_50": 22.82,
@@ -171,7 +171,7 @@
         },
         {
             "ticker": "UCG.MI",
-            "nome": "UCG.MI",
+            "nome": "UniCredit S.p.A.",
             "prezzo": 82.94,
             "sma_20": 79.05,
             "sma_50": 76.46,
@@ -213,7 +213,7 @@
         },
         {
             "ticker": "IP.MI",
-            "nome": "IP.MI",
+            "nome": "Interpump Group S.p.A.",
             "prezzo": 41.46,
             "sma_20": 39.88,
             "sma_50": 38.58,
@@ -255,7 +255,7 @@
         },
         {
             "ticker": "BPE.MI",
-            "nome": "BPE.MI",
+            "nome": "BPER Banca SpA",
             "prezzo": 12.85,
             "sma_20": 12.32,
             "sma_50": 12.52,
@@ -297,7 +297,7 @@
         },
         {
             "ticker": "RACE.MI",
-            "nome": "RACE.MI",
+            "nome": "Ferrari N.V.",
             "prezzo": 386.2,
             "sma_20": 374.67,
             "sma_50": 368.79,
@@ -339,7 +339,7 @@
         },
         {
             "ticker": "G.MI",
-            "nome": "G.MI",
+            "nome": "Assicurazioni Generali S.p.A.",
             "prezzo": 46.07,
             "sma_20": 44.69,
             "sma_50": 43.93,
@@ -381,7 +381,7 @@
         },
         {
             "ticker": "MB.MI",
-            "nome": "MB.MI",
+            "nome": "Mediobanca Banca di Credito Finanziario S.p.A.",
             "prezzo": 26.81,
             "sma_20": 26.04,
             "sma_50": 26.05,
@@ -423,7 +423,7 @@
         },
         {
             "ticker": "ENEL.MI",
-            "nome": "ENEL.MI",
+            "nome": "Enel SpA",
             "prezzo": 10.03,
             "sma_20": 9.94,
             "sma_50": 9.68,
@@ -465,7 +465,7 @@
         },
         {
             "ticker": "ENI.MI",
-            "nome": "ENI.MI",
+            "nome": "Eni S.p.A.",
             "prezzo": 25.08,
             "sma_20": 24.11,
             "sma_50": 24.56,
@@ -507,7 +507,7 @@
         },
         {
             "ticker": "BMPS.MI",
-            "nome": "BMPS.MI",
+            "nome": "Banca Monte dei Paschi di Siena S.p.A.",
             "prezzo": 11.11,
             "sma_20": 10.82,
             "sma_50": 10.95,
@@ -549,7 +549,7 @@
         },
         {
             "ticker": "ISP.MI",
-            "nome": "ISP.MI",
+            "nome": "Intesa Sanpaolo S.p.A.",
             "prezzo": 5.84,
             "sma_20": 5.69,
             "sma_50": 5.77,
@@ -591,7 +591,7 @@
         },
         {
             "ticker": "PIRC.MI",
-            "nome": "PIRC.MI",
+            "nome": "Pirelli & C. S.p.A.",
             "prezzo": 6.43,
             "sma_20": 6.31,
             "sma_50": 6.48,
