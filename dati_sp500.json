@@ -1,5 +1,5 @@
 {
-    "ultimo_aggiornamento": "2026-12-31 21:37:46",
+    "ultimo_aggiornamento": "2027-01-01 21:52:36",
     "dati": [
         {
             "ticker": "META",
@@ -46,10 +46,10 @@
         {
             "ticker": "CMCSA",
             "nome": "Comcast Corporation",
-            "prezzo": 27.27,
+            "prezzo": 27.28,
             "sma_20": 26.43,
             "sma_50": 25.14,
-            "rsi": 62.55,
+            "rsi": 62.63,
             "segnale": "Rialzista (Buy/Accumulo)",
             "motivazione": "Medie mobili a favore e RSI equilibrato.",
             "storico": [
@@ -82,7 +82,7 @@
                 27.53,
                 27.51,
                 27.37,
-                27.27
+                27.28
             ]
         },
         {
